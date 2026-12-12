@@ -22,6 +22,63 @@
     </header>
 
     <main>
+        <section>
+            <h2>Krijoni llogarine tuaj</h2>
+            <p>Plotesoni te dhenat per t'u regjistruar.</p>
+
+            <form id="register-form">
+                <label for="name">Emri dhe Mbiemri:</label>
+                <input
+                type="text"
+                id="name"
+                placeholder="Shkruani emrin dhe mbiemrin"
+                required
+                >
+                <label for="email">Email-i:</label>
+                <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Shkruani email-in"
+                required
+                >
+                <label for="phone">Numri i telefonit:</label>
+                <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Shkruani numrin e telefonit"
+                >
+
+                <label for="phone">Fjalekalimi:</label>
+                <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Se paku 8 karaktere"
+                minlength="8"
+                required
+                >
+
+                <label for="confirm-password">Perseriteni fjalekalimin:</label>
+                <input
+                type="password"
+                id="confirm-password"
+                placeholder="Shkruani perseri fjalekalimin"
+                minlength="8"
+                required
+                >
+
+                <label>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    Pranoj kushtet e perdorimit 
+                </label>
+                <button type="submit">Regjistrohu</button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
 
     </main>
 </body>
