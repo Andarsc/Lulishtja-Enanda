@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Produktet Lulishtja Enanda</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/porosia.js" defer></script>
 </head>
 <body>
     <header>
@@ -17,7 +18,9 @@
                 <li><a href="login.html">Kyçuni</a></li>
                 <li><a href="register.html">Regjistrohuni</a></li>
                 <li><a href="kontakt.html">Na kontaktoni</a></li>
-                <li><a href="porosit.html">Porosit</a></li>
+                <li><a href="porosit.html">
+                    Porosit (<span id="numri-porosise">0</span>)
+                </a></li>
             </ul>
         </nav>
     </header>
@@ -32,7 +35,7 @@
                     Gjej lulet qe ju pasqyrojne ndjenjat.
                 </p>
                 <a href="koleksioni yne" class="butoni-lule">
-                    Zbulo Koleksionin Tone
+                    Zbulo Koleksionin tonë
                 </a>
         
             </div>
@@ -67,7 +70,9 @@
                      <p> Pak ngjyre ne jeten tuaj.</p>
                      <div class="produkti-fund">
                         <strong>30.00 €</strong>
-                        <a href="porosit.html">Porosit</a>
+                        <button type="button" class="shto" id="shto-buqeta">
+                           Shto në porosi
+                        </button>
                      </div>
                 </article>
                 <article class="produktet" data-kategoria="trendafila">
@@ -76,7 +81,9 @@
                     <p> Trendafila te kuq per te shprehur dashuri</p>
                     <div class="produkti-fund">
                         <strong>2,5€ copa</strong>
-                        <a href="porosit.html">Porosit</a>
+                        <button type="button" class="shto" id="shto-trendafila">
+                            Shto ne porosi
+                        </button>
                     </div>
                 </div>
                 </article>
@@ -86,14 +93,25 @@
                     <p>Dieffenbachia bime e kendshme per shtepi</p>
                     <div class="produkti-fund">
                         <strong>25.00€ </strong>
-                        <a href="porosit.html">Porosit</a>
-
+                        <button type="button" class="shto" id="shto-bime">
+                            Shto ne porosi
+                        </button>
                     </div>
                 </article>
+            </div>
+            <p id="njoftimi" aria-live="polite"></p>
 
+            <div class="shiko-porosine">
+                <a href="porosit.html" class="butoni-lule">
+                    Shiko porosinë
+                </a>
             </div>
         </section>
-
+        
     </main>
+     <footer>
+        <p>Lulishtja Enanda Prishtinë, Kosovë</p>
+        <p>&copy; 2026 Lulishtja Enanda</p>
+    </footer>
 </body>
 </html>
