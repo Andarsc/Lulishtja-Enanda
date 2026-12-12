@@ -75,39 +75,55 @@
             value="1"
             required
             >
+            <form id="order-form">
 
-            <label for="payment">Menyrat e pageses:</label>
-            <select id="payment" name="payment" required>
-                <option value="">Zgjithni menyren e pageses</option>
-                <option value="cash">Para ne dore kur merret porosia</option>
-                 <option value="online">Pagese Online</option>
-            </select>
-            <section id="bank-info" hidden>
-                <h3>Te dhenat per pagese online</h3>
+    <label for="product">Produkti:</label>
+    <input type="text" id="product" name="product" required>
 
-                <p>
-                    Perfituesi:
-                    <strong>Lulishtja Enanda</strong>
-                </p>
-                <p>
-                    Xhirollogaria / IBAN
-                    <strong>VENDOSE KETU NUMRIN REAL TE LLOGARISE</strong>
-                </p>
-                <p>
-                    Pershkrimi i pageses:
-                    <strong>Pagesa e porosise</strong>
-                </p>
-                <p>
-                    Pasi ta beni transferin, prisni konfirmimin e dyaqanit ne email-in tuaj.                   
-                </p>
-            </section>
-            </p> 
-            <input 
-            id="total">Totali: 0 €
+    <label for="quantity">Sasia:</label>
+    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+
+    <label for="payment">Mënyra e pagesës:</label>
+    <select id="payment" name="payment" required>
+        <option value="">Zgjidhni mënyrën e pagesës</option>
+        <option value="cash">Para në dorë kur merret porosia</option>
+        <option value="online">Transfer bankar</option>
+    </select>
+
+    <section id="bank-info" hidden>
+        <h3>Të dhënat për pagesë</h3>
+
+        <p>
+            Përfituesi:
+            <strong>Lulishtja Enanda</strong>
         </p>
 
-            <button type="submit">Dergo porosine</button>
+        <p>
+            Xhirollogaria / IBAN:
+            <strong>VENDOSE KËTU NUMRIN REAL TË LLOGARISË</strong>
+        </p>
 
-            <p id="message" aria-live="polite"></p>
-        </form>
+        <p>
+            Përshkrimi i pagesës:
+            <strong>Pagesa e porosisë</strong>
+        </p>
+
+        <p>Pasi ta bëni transferin, prisni konfirmimin e dyqanit.</p>
     </section>
+
+    <p id="total">Totali: 0.00 €</p>
+
+    <button type="submit">Dërgo porosinë</button>
+
+    <p id="message" aria-live="polite"></p>
+</form>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lulishtja Enanda</p>
+    </footer>
+
+</body>
+</html>
+            
