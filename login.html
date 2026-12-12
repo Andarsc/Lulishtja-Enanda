@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lulishtja Enanda</title>
+    <title>Lulishtja Enanda - Kyquni </title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,7 +22,42 @@
     </header>
 
     <main>
+        <section>
+            <h2>Kyquni ne llogarine tuaj </h2>
+            <p>Shkruani email-in dhe fjalekalimin per te vazhduar</p>
 
+            <form id="login-form">
+                <label for="email">Email-i:</label>
+                <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Shkruani email-in"
+                required
+                >
+                <label for="password">Fjalekalimin:</label>
+                <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Shkruani fjalekalimin"
+                required
+                >
+                <button type="button" id="show password">
+                    Shfaq fjalekalimin
+                </button>
+                <label for="remember">
+                    <input type="checkbox" id="remember" name="remember">
+                    Me mbaj mend
+                </label>
+                <button type="submit">Kyquni</button>
+
+                <p id="message"></p>
+            </form>
+            <p>Nuk keni llogari?
+                <a herf="register.html">Regjistrohuni ketu</a>
+            </p>
+        </section>
     </main>
 </body>
 </html>
