@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lulishtja Enanda</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="register.js" defer></script>
 </head>
 <body>
     <header>
@@ -32,6 +33,7 @@
                 <input
                 type="text"
                 id="name"
+                name="name"
                 placeholder="Shkruani emrin dhe mbiemrin"
                 required
                 >
@@ -65,6 +67,7 @@
                 <input
                 type="password"
                 id="confirm-password"
+                name="confirm-password"
                 placeholder="Shkruani perseri fjalekalimin"
                 minlength="8"
                 required
@@ -76,7 +79,7 @@
                 </label>
                 <button type="submit">Regjistrohu</button>
 
-                <p id="message"></p>
+                <p id="message" aria-live="polite"></p>
 
             </form>
         </section>
