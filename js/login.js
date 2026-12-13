@@ -11,7 +11,6 @@ showPasswordButton.addEventListener("click" , function () {
         showPasswordButton.textContent = "Shfaq fjalekalimin";
     }
 });
-
 loginForm.addEventListener("submit",function (event) {
     event.preventDefault();
 

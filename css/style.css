@@ -1,0 +1,21 @@
+body{
+    margin:0;
+    backgroung-color: #F8F4EB;
+    color: #203D32;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+h1,h2,h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: normal;
+    line-height: 1.2;
+    margin:0 0 16px;
+}
+h2{
+    color: #651f35;
+    font-size: 2rem;
+}

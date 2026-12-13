@@ -7,41 +7,41 @@ let currentSlide = 0;
 
 slides.forEach(function (slide,index){
     const dot = document.createElement("button");
-
     dot.type = "button";
     dot.classList.add("dot");
-    dot.setAttribute("aria-label", 'Shfaq sliden $ {index +1}' );
-
+    dot.setAttribute("aria-label", `Shfaq sliden ${index +1}`);
     dot.addEventListener("click", function () {
         currentSlide = index;
-        showSlide(currentSlide);
+        showSlide();
     });
-    dotsContainer.append(dot);
+    dotsContainer.appendChild(dot);
 });
-
-const dots = dotsContainer.querySelectorAll(".dot");
-
-function showSlide(index) {
-    slides.forEach(function (slide, slideIndex) { 
-        slide.classList.toggle("active", dotIndex === index);
-    });
-    dots.forEach(function (dot, dotIndex){
-        dot.classList.toggle("active", dotIndex === index);
-    });
+const dots = document.querySelectorAll(".dot");
+function showSlide() {
+    for (let i = 0; i < slides.length; i++) {
+        if (i === currentSlide) {
+            slides[i].classList.add('active');
+            dots[i].classList.add('active');
+            dots[i].setAttribute('aria-pressed', 'true');
+        } else {
+            slides[i].classList.remove('active');
+            dots[i].classList.remove('active');
+            dots[i].setAttribute('aria-pressed', 'false');
+        }
+    }
+}
     previousButton.addEventListener("click", function () {
         currentSlide--;
-
         if(currentSlide < 0) {
             currentSlide = slides.length - 1;
         }
-        showSlide(currentSlide);
+        showSlide();
     });
     nextButton.addEventListener("click", function () {
         currentSlide++;
-
-        if(currentSlide >= slides.length) {
+        if(currentSlide == slides.length) {
             currentSlide = 0;
         }
-        showSlide(currentSlide);
+        showSlide();
     });
-    showSlide(currentSlide)}
+    showSlide();
