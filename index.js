@@ -6,7 +6,7 @@ const dotsContainer = document.querySelector(".dots");
 let currentSlide = 0;
 
 slides.forEach(function (slide,index){
-    consr dot = document.createElement("button");
+    const dot = document.createElement("button");
 
     dot.type = "button";
     dot.classList.add("dot");
@@ -44,4 +44,4 @@ function showSlide(index) {
         }
         showSlide(currentSlide);
     });
-    showSlide(currentSlide);
+    showSlide(currentSlide)}
