@@ -5,7 +5,7 @@ const showPasswordButton = document.querySelector("#show-password");
 const showConfirmPasswordButton = document.querySelector("#show-confirm-password");
 const message = document.querySelector("#message");
 
-showConfirmPasswordButton.addEventListener("click" , function () {
+showPasswordButton.addEventListener("click" , function () {
     if(passwordInput.type === "password") {
         passwordInput.type = "text";
         showPasswordButton.textContent = "Fsheh";
@@ -31,17 +31,15 @@ confirmPasswordInput.addEventListener("input" , function () {
 registerForm.addEventListener("submit", function (event) {
     event.preventDefault();
     message.textContent = "";
-    return;
 
-
-    if(!registerForm,checkValidity()) {
+    if(!registerForm.checkValidity()) {
         registerForm.reportValidity();
         return;
     }
     if(passwordInput.value !== confirmPasswordInput.value) {
         message.textContent = "Fjalekalimet nuk perputhen.Shkruani perseri fjalekalimin.";
         confirmPasswordInput.focus();
-        return
+        return;
     }
-    message.textContent = "Formulari u plotesua me sukses"
+    message.textContent = "Formulari u plotesua me sukses";
 });
