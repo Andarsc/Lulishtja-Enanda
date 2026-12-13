@@ -30,14 +30,16 @@ confirmPasswordInput.addEventListener("input" , function () {
 
 registerForm.addEventListener("submit", function (event) {
     event.preventDefault();
-    confirmPasswordInput.setCustomValidity;
+    message.textContent = "";
+    return;
+
 
     if(!registerForm,checkValidity()) {
         registerForm.reportValidity();
         return;
     }
     if(passwordInput.value !== confirmPasswordInput.value) {
-        message.textContent = "Fjalekalimet nuk perputhen.";
+        message.textContent = "Fjalekalimet nuk perputhen.Shkruani perseri fjalekalimin.";
         confirmPasswordInput.focus();
         return
     }
