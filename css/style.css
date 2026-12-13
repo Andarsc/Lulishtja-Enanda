@@ -269,7 +269,7 @@ footer {
     cursor: pointer;
 }
 
-.Filtre button:hover;
+.Filtre button:hover,
 .Filtre button.aktiv {
     background-color: #55704f;
     color:#ffffff;
