@@ -330,3 +330,76 @@ footer {
     font-weight: 700;
 }
 
+.fidelity-wrapper {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.carte {
+    flex: 2;
+    padding: 2rem;
+    background-color: #6b1a2c;
+    color: #ffffff;
+}
+
+.carte h3 {
+    color: #ffffff;
+}
+
+.lula {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6ram;
+    margin: 1.5rem 0;
+}
+
+.lula > * {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid #f4e8e6;
+    color: #f4e8e6;
+    font-size: 1.3rem;
+}
+
+.lula .plot,
+.lula .aktiv,
+.lula .active {
+    background-color: #f4e8e6;
+    color: #6b1a2c;
+}
+
+.carte .btn {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #6b1a2c;
+}
+
+.carte .btn:hover {
+    background-color: #55704f;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.aventages {
+    flex: 1;
+    padding: 2rem;
+    background-color: #e6ece3;
+    border-left: 3px solid #55704f;
+}
+
+.aventages h3 {
+    color: #55704f;
+}
+
+.aventages h3 {
+    color: #55704f;
+}
+
+.aventages li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #e2d5d1;
+}
