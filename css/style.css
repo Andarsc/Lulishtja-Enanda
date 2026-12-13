@@ -1,21 +1,231 @@
 body{
     margin:0;
-    backgroung-color: #F8F4EB;
-    color: #203D32;
-    font-family: Arial, sans-serif;
+    backgroung-color: #fbf8f5;
+    color: #2e2326;
+    font-family: "Karla", Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
+main{
+    flex:1;
+    width: 100% ;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
 h1,h2,h3{
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-weight: normal;
+    font-weight: 400;
     line-height: 1.2;
-    margin:0 0 16px;
+    color:#6b1a2c;
 }
 h2{
-    color: #651f35;
+    margin-bottom:  0.75rem;;
     font-size: 2rem;
+}
+h3{
+    font-size:  1.4rem;
+    margin-bottom: 0.5rem;
+}
+p{
+    margin-bottom: 1rem;
+}
+a{
+    color:#6b1a2c;
+}
+a:hover{
+    color: #55704f;
+}
+img{
+    display: block;
+    max-width: 100%;
+}
+ul{
+    list-style: none;
+}
+section {
+    margin-bottom: 3rem;
+}
+.nen-titull,
+.pershkrimi{
+    font-family:"Libre Caslon Text", Georgia,serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color:#716164;
+}
+.btn,
+.butoni-lule,
+.shto,
+form button[type="submit"]{
+    display: inline-block;
+    padding: 0.80rem 1.6rem;
+    border: 1px solid #6b1a2c;
+    border-radius: 0%;
+    background-color: #6b1a2c;
+    color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.90rem;
+    font-weight: 900;
+    letter-spacing: 0.07;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.btn:hover,
+.butoni-lule:hover,
+.shto:hover,
+form button[type="submit"]:hover{
+    background-color: transparent;
+    color:#ffffff;
+}
+.btn-dyte{
+    background-color: #6b1a2c;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:1rem;
+    padding: 1.30rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 3px solid #6b1a2c;
+}
+header h1{
+    font-size: 1.8rem;
+}
+header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap:0,25rem 1,5rem;
+}
+header nav a{
+    display:block;
+    padding: 0.25rem 0;
+    border-bottom-color: 2px solid transparent;
+    color:#2e2326;
+    font-size:0.95rem;
+}
+header nav a:hover {
+    color: #6b1a2c;
+    border-bottom-color: #55704f;
+}
+header nav a[aria-current="page"] {
+    color: #6b1a2c;
+    font-weight: 700;
+    border-bottom-color: #6b1a2c;
+}
+#numri-porosise {
+    font-weight: 700;
+    color: #55704f;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 1.5rem 2rem;
+    background-color: #6b1a2c;
+    color: #f4e8e6;
+    font-size: 0.9rem;
+}
+.hero {
+    padding: 3rem 0;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 3rem;
+}
+.hero p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    color: #6d5f62;
+    margin-bottom: 2rem;
+}
+.slider {
+    position: relative;
+    border: 1px solid #e2d5d1;
+    overflow: hidden;
+}
+.slide{
+    display: none;
+    min-height: 460px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: flex-end;
+}
+.slide{
+    display: none;
+    min-height: 460px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: flex-end;
+}
+.slide.active{
+    display: flex;
+}
+.slide article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 45%;
+    padding: 3rem;
+    background-color: #f4e8e6;
+}
+.slide article h2 {
+    font-size: 2rem;
+}
+.arrow {
+    position: absolute;
+    top: 50%;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-top: -1.4rem;
+    border: none;
+    background-color: #ffffff;
+    color: #6b1a2c;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+}
+.prev::before {
+    content: "‹";
+}
+
+.next::before {
+    content: "›";
+}
+.arrow:hover {
+    background-color: #6b1a2c;
+    color: #ffffff;
+}
+.prev {
+    left: 0;
+}
+.next {
+    left: 55%;
+    margin-left: -2.75rem;
+}
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 1rem;
+    background-color: #ffffff;
+}
+.dots button {
+    width: 0.8rem;
+    height: 0.8rem;
+    border: 1px solid #6b1a2c;
+    background-color: transparent;
+    cursor: pointer;
+}
+.dots button.active {
+    background-color: #6b1a2c;
 }
