@@ -363,7 +363,7 @@ input[type="checkbox"],
 input[type="radio"] {
     width: auto;
     accent-color: #6b1a2c;
-
+}
 fieldset {
     margin-top: 0.6rem;
     padding: 0.8rem 1rem;
