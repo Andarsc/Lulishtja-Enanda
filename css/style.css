@@ -331,93 +331,16 @@ footer {
     color: #55704f;
     font-weight: 700;
 }
-
-.fidelity-wrapper {
-    display: flex;
-    gap: 2rem;
-    margin-top: 2rem;
-}
-
-.carte {
-    flex: 2;
-    padding: 2rem;
-    background-color: #6b1a2c;
-    color: #ffffff;
-}
-
-.carte h3 {
-    color: #ffffff;
-}
-
-.lula {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6ram;
-    margin: 1.5rem 0;
-}
-
-.lula > * {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 3rem;
-    height: 3rem;
-    border: 1px solid #f4e8e6;
-    color: #f4e8e6;
-    font-size: 1.3rem;
-}
-
-.lula .plot,
-.lula .aktiv,
-.lula .active {
-    background-color: #f4e8e6;
-    color: #6b1a2c;
-}
-
-.carte .btn {
-    background-color: #ffffff;
-    border-color: #ffffff;
-    color: #6b1a2c;
-}
-
-.carte .btn:hover {
-    background-color: #55704f;
-    border-color: #ffffff;
-    color: #ffffff;
-}
-
-.aventages {
-    flex: 1;
-    padding: 2rem;
-    background-color: #e6ece3;
-    border-left: 3px solid #55704f;
-}
-
-.aventages h3 {
-    color: #55704f;
-}
-
-.aventages h3 {
-    color: #55704f;
-}
-
-.aventages li {
-    padding: 0.6rem 0;
-    border-bottom: 1px solid #e2d5d1;
-}
-
 form {
     display: flex;
     flex-direction: column;
     gap: 0.4rem;
 }
-
 label {
     margin-top: 0.6rem;
     font-size: 0.9rem;
     font-weight: 500;
 }
-
 input,
 select,
 textarea {
@@ -427,36 +350,25 @@ textarea {
     border-radius: 0;
     background-color: #ffffff;
     color: #2e2326;
-    font-family: "Karla", Arial, Helvetica, sans-serif;
+    font-family: "Karla", Arial, sans-serif;
     font-size: 1rem;
 }
-
 input:focus,
 select:focus,
 textarea:focus {
     outline: 1px solid #6b1a2c;
     border-color: #6b1a2c;
 }
-
 input[type="checkbox"],
-input[type="radio"]{
+input[type="radio"] {
     width: auto;
     accent-color: #6b1a2c;
-}
-
-.kutia {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    font-weight: 400;
-}
 
 fieldset {
     margin-top: 0.6rem;
     padding: 0.8rem 1rem;
     border: 1px solid #e2d5d1;
 }
-
 legend {
     padding: 0 0.4rem;
     font-size: 0.9rem;
@@ -469,7 +381,7 @@ fieldset.kutia {
 
 form button[type="submit"]{
     align-self: flex-start;
-    margin-top: 0.3rem;
+    margin-top: 1.3rem;
 }
 
 form button[type="submit"]{
@@ -477,17 +389,17 @@ form button[type="submit"]{
     margin-top: 1.2rem;
 }
 
-.passsword-wrapper,
+.password-wrapper,
 #register-form > div {
     display: flex;
 }
 
-.passsword-wrapper,
+.password-wrapper,
 #register-form > div {
     display: flex;
 }
 
-.passsword-wrapper input,
+.password-wrapper input,
 #register-form > div input {
     flex: 1;
     min-width: 0;
@@ -520,18 +432,20 @@ p#message,
 
 #login-form,
 #register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 100%;
     max-width: 480px;
-    margin: 0 auto;
+    margin: 2rem auto;
     padding: 2.5rem;
     background-color: #ffffff;
     border-top: 3px solid #6b1a2c;
 }
-
 textarea {
     min-height: 130px;
     resize: vertical;
 }
-
 .contact {
     display: flex;
     flex-wrap: wrap;
@@ -720,4 +634,131 @@ textarea {
 .produktet[hidden],
 .slide[hidden] {
     display: none;
+}
+.besnikeria-index {
+    text-align: center;
+    background-color: #faf6ef;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+.fidelity-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.karta-index {
+    width: 100%;
+    max-width: 450px;
+    margin: 25px auto;
+    background-color: #244337;
+    color: #faf6ef;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 50px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.karta-index h3 {
+    color: #faf6ef;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+}
+
+.lula {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px auto;
+    max-width: 400px;
+}
+
+.lula span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #d5c4a3;
+    border-radius: 50%;
+    color:#d5c4a3;
+    font-size: 1.5rem;
+}
+.lula .plot{
+    background-color: #d5c4a3;
+    color: #244337;
+    font-weight: bold;
+}
+.karta-index .btn {
+    background-color: #d5c4a3;
+    border-color: #d5c4a3;
+    color: #244337;
+}
+.karta-index .btn:hover {
+    background-color: #55704f;
+    border-color: #d5c4a3;
+    color: #ffffff;
+}
+.karta-index .btn:disabled {
+    background-color: #a9a9a9;
+    border-color: #a9a9a9;
+    color: #ffffff;
+    cursor: not-allowed;
+}
+.avantages {
+    flex: 1;
+    padding: 2rem;
+    background-color: #e6ece3;
+    border-left: 3px solid #55704f;
+}
+.avantages h3 {
+    color: #55704f;
+}
+.avantages li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #e2d5d1;
+}
+@media (max-width: 600px) {
+    .karta-index {
+        padding: 20px;
+    }
+
+    .lula span {
+        width: 32px;
+        height: 32px;
+    }
+    .lula {
+        gap: 8px;
+        max-width: 300px;
+        margin: 15px 0;
+    }
+    .fidelity-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width: 600px) {
+    #login-form,
+    #register-form {
+        width: 100%;
+        padding: 1.2rem;
+    }
+    .password-wrapper,
+    #register-form > div {
+        flex-direction: column;
+    }
+    #show-password,
+    #show-confirm-password {
+        width: 100%;
+        padding: 0.6rem;
+        border: 1px solid #e2d5d1;
+    }
+    #login-form button[type="submit"],
+    #register-form button[type="submit"] {
+        width: 100%;
+    }
 }

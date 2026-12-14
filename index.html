@@ -5,7 +5,9 @@
        <meta name="viewport" content="width=device-width,initial-scale=1.0">
        <title>Lulishtja Enanda</title>
        <link rel="stylesheet" href="css/style.css">
+       <script src="js/porosia.js" defer></script>
        <script src="js/index.js" defer></script>
+       <script src="js/fidelity.js" defer></script>
         </head>
     <body>
         <header>
@@ -18,7 +20,11 @@
                     <li><a href="login.html">Kyçuni</a></li>
                     <li><a href="register.html">Regjistrohuni</a></li>
                     <li><a href="kontakt.html">Na kontaktoni</a></li>
-                      <li><a href="porosit.html">Porosit</a></li>
+                    <li>
+                       <a href="porosit.html">
+                           Porosit (<span id="numri-porosise">0</span>)
+                         </a>
+                     </li>
                 </ul>
             </nav>
         </header>
@@ -56,6 +62,17 @@
     <button class="arrow prev" aria-label="Para"></button>
     <button class="arrow next" aria-label="Pas"></button>
     <div class="dots"></div>
+     </section>
+     <section class="besnikeria-index">
+      <h2>Karta e Besnikërisë</h2>
+      <p>Cdo blerje që bëni në Lulishtja Enanda ju jep vula që mund t'i shfrytëzoni për të fituar buqeta falas!</p>
+      <article class="karta-index">
+        <h3>Lulishtja Enanda </h3>
+        <p> Karta e Besnikerise</p>
+        <div class="lula" id="lula"></div>
+        <p id="mesazhi">Keni 0 pikë nga 12.</p>
+      </article>
+      <a href="fidelity.html" class="btn">Zbulo më shumë</a>
      </section>
  </main>
   <footer>
