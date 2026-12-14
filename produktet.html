@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lulishtja Enanda</title>
+    <title>Produktet Lulishtja Enanda</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/porosia.js" defer></script>
 </head>
 <body>
     <header>
@@ -17,12 +18,99 @@
                 <li><a href="login.html">Kyçuni</a></li>
                 <li><a href="register.html">Regjistrohuni</a></li>
                 <li><a href="kontakt.html">Na kontaktoni</a></li>
+                <li><a href="porosit.html">
+                    Porosit (<span id="numri-porosise">0</span>)
+                </a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main class="faqja-produkteve">
+        <section class="produktet-hyrje">
+            <div class="hyrje-tekst">
+                <h2> Me dashuri, nga Enanda Prishtina</h2>
+                <h3> Lulet shprehen ne vend tuajin</h3>
+                <p> 
+                    Per ditet e veçanta, te zakonshme dhe ato te ndishmet.
+                    Gjej lulet qe ju pasqyrojne ndjenjat.
+                </p>
+                <a href="#koleksioni" class="butoni-lule">
+                    Zbulo Koleksionin tonë
+                </a>
+        
+            </div>
+            <img src="images/buqetapembe.jpg"
+                 alt="Buqetë me rose sipar deshires">
+        </section>
+
+        <section id="koleksioni" class="Koleksioni">
+            <h2>Koleksioni ynë</h2>
+            <p class="pershkrimi">
+                Çdo lule ka nje histori.Cila eshte e jotja?
+            </p>
+            <div class="Filtre">
+                <button type="button" class="aktiv"
+                data-kategoria="krejt">Te gjitha</button>
+
+                <button type="button"
+                data-kategoria="buqeta">Buqeta</button>
+
+                <button type="button"
+                data-kategoria="trendafila">Trendafila</button>
+
+                <button type="button"
+                data-kategoria="bime">Bimë</button>
+
+            </div>
+            <div class="lista-produkteve">
+                <article class="produktet" data-kategoria="buqeta">
+                    <img src="images/buqetakuqe.jpg" alt="Buqeta">
+    
+                     <h3>Ngjyra te shumta</h3>
+                     <p> Pak ngjyre ne jeten tuaj.</p>
+                     <div class="produkti-fund">
+                        <strong>30.00 €</strong>
+                        <button type="button" class="shto" id="shto-buqeta">
+                           Shto në porosi
+                        </button>
+                     </div>
+                </article>
+                <article class="produktet" data-kategoria="trendafila">
+                    <img src="images/trendafila.jpg" alt="trendafila">
+                    <h3>Pak dashuri</h3>
+                    <p> Trendafila te kuq per te shprehur dashuri</p>
+                    <div class="produkti-fund">
+                        <strong>2,5€ copa</strong>
+                        <button type="button" class="shto" id="shto-trendafila">
+                            Shto ne porosi
+                        </button>
+                    </div>
+                </article>
+                <article class="produktet" data-kategoria="bime">
+                    <img src="images/bime.jpg" alt="bime">
+                    <h3>Gjelbrim per nje ambient natyre</h3>
+                    <p>Dieffenbachia bime e kendshme per shtepi</p>
+                    <div class="produkti-fund">
+                        <strong>25.00€ </strong>
+                        <button type="button" class="shto" id="shto-bime">
+                            Shto ne porosi
+                        </button>
+                    </div>
+                </article>
+            </div>
+            <p id="njoftimi" aria-live="polite"></p>
+
+            <div class="shiko-porosine">
+                <a href="porosit.html" class="butoni-lule">
+                    Shiko porosinë
+                </a>
+            </div>
+        </section>
 
     </main>
+     <footer>
+        <p>Lulishtja Enanda Prishtinë, Kosovë</p>
+        <p>&copy; 2026 Lulishtja Enanda</p>
+    </footer>
 </body>
 </html>

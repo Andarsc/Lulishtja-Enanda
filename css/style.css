@@ -1,0 +1,723 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin:0;
+    background-color: #fbf8f5;
+    color: #2e2326;
+    font-family: "Karla", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex:1;
+    width: 100% ;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+h1,h2,h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    line-height: 1.2;
+    color:#6b1a2c;
+}
+h2{
+    margin-bottom:  0.75rem;;
+    font-size: 2rem;
+}
+h3{
+    font-size:  1.4rem;
+    margin-bottom: 0.5rem;
+}
+p{
+    margin-bottom: 1rem;
+}
+a{
+    color:#6b1a2c;
+}
+a:hover{
+    color: #55704f;
+}
+img{
+    display: block;
+    max-width: 100%;
+}
+ul{
+    list-style: none;
+}
+section {
+    margin-bottom: 3rem;
+}
+.nen-titull,
+.pershkrimi{
+    font-family:"Libre Caslon Text", Georgia,serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color:#716164;
+}
+.btn,
+.butoni-lule,
+.shto,
+form button[type="submit"]{
+    display: inline-block;
+    padding: 0.80rem 1.6rem;
+    border: 1px solid #6b1a2c;
+    border-radius: 0%;
+    background-color: #6b1a2c;
+    color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.90rem;
+    font-weight: 900;
+    letter-spacing: 0.7;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.btn:hover,
+.butoni-lule:hover,
+.shto:hover,
+form button[type="submit"]:hover{
+    background-color: #4a1020;
+    color:#ffffff;
+}
+.btn-dyte{
+    background-color: #6b1a2c;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:1rem;
+    padding: 1.30rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 3px solid #6b1a2c;
+}
+header h1{
+    font-size: 1.8rem;
+}
+header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap:0.25rem 1.5rem;
+}
+header nav a{
+    display:block;
+    padding: 0.25rem 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size:0.95rem;
+    font-weight:400;
+    text-transform: uppercase;
+    border-bottom-color: 2px solid transparent;
+    color:#2e2326;
+    font-size:0.95rem;
+}
+header nav a:hover {
+    color: #6b1a2c;
+    border-bottom-color: #55704f;
+}
+header nav a[aria-current="page"] {
+    color: #6b1a2c;
+    font-weight: 700;
+    border-bottom-color: #6b1a2c;
+}
+#numri-porosise {
+    font-weight: 700;
+    color: #55704f;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 1.5rem 2rem;
+    background-color: #6b1a2c;
+    color: #f4e8e6;
+    font-size: 0.9rem;
+}
+.hero {
+    padding: 3rem 0;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 3rem;
+}
+.hero p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    color: #6d5f62;
+    margin-bottom: 2rem;
+}
+.slider {
+    position: relative;
+    border: 1px solid #e2d5d1;
+    overflow: hidden;
+}
+
+.slide{
+    display: none;
+    min-height: 460px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: flex-end;
+}
+.slide.active{
+    display: flex;
+}
+.slide article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 45%;
+    padding: 3rem;
+    background-color: #f4e8e6;
+}
+.slide article h2 {
+    font-size: 2rem;
+}
+.arrow {
+    position: absolute;
+    top: 50%;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-top: -1.4rem;
+    border: none;
+    background-color: #ffffff;
+    color: #6b1a2c;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+}
+.prev::before {
+    content: "‹";
+}
+
+.next::before {
+    content: "›";
+}
+.arrow:hover {
+    background-color: #6b1a2c;
+    color: #ffffff;
+}
+.prev {
+    left: 0;
+}
+.next {
+    left: 55%;
+    margin-left: -2.75rem;
+}
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 1rem;
+    background-color: #ffffff;
+}
+.dots button {
+    width: 0.8rem;
+    height: 0.8rem;
+    border: 1px solid #6b1a2c;
+    background-color: transparent;
+    cursor: pointer;
+}
+.dots button.active {
+    background-color: #6b1a2c;
+}
+.produktet-hyrje {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.hyrje-tekst {
+    flex: 1;
+}
+
+.produktet-hyrje img {
+    flex: 1;
+    width: 50%;
+    min-width: 0;
+    height: 420px;
+    object-fit: cover;
+}
+
+.Koleksioni {
+    text-align: center;
+}
+
+.Filtre {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.5rem 0 2rem;
+}
+
+.Filtre button {
+    padding: 0.5rem 1.2rem;
+    border: 1px solid #55704f;
+    background-color: transparent;
+    color: #55704f;
+    font-family: "Karla", Arial, sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.Filtre button:hover,
+.Filtre button.aktiv {
+    background-color: #55704f;
+    color:#ffffff;
+}
+
+.lista-produkteve {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.produktet {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 280px;
+    min-width: 0;
+    max-width: 350px;
+    background-color: #ffffff;
+    border: 1px solid #e2d5d1;
+    text-align: left;
+}
+
+.produktet img {
+    width: 100%;
+    height:  320px;
+    object-fit: cover;
+}
+
+.produkti-fund {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    padding: 1rem 1.25rem;
+    border-top: 1px solid #e2d5d1;
+}
+.produktet > p {
+    flex: 1;
+}
+.produkti-fund strong {
+    color: #6b1a2c;
+    font-size: 1.1rem;
+}
+
+.produktet.shto{
+    padding:0.6rem 1rem;
+    font-size: 0.75;
+}
+
+.shiko-porosine {
+    margin-top: 1rem;
+}
+
+#njoftimi {
+    margin-top: 1.5rem;
+    color: #55704f;
+    font-weight: 700;
+}
+
+.fidelity-wrapper {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.carte {
+    flex: 2;
+    padding: 2rem;
+    background-color: #6b1a2c;
+    color: #ffffff;
+}
+
+.carte h3 {
+    color: #ffffff;
+}
+
+.lula {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6ram;
+    margin: 1.5rem 0;
+}
+
+.lula > * {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid #f4e8e6;
+    color: #f4e8e6;
+    font-size: 1.3rem;
+}
+
+.lula .plot,
+.lula .aktiv,
+.lula .active {
+    background-color: #f4e8e6;
+    color: #6b1a2c;
+}
+
+.carte .btn {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #6b1a2c;
+}
+
+.carte .btn:hover {
+    background-color: #55704f;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.aventages {
+    flex: 1;
+    padding: 2rem;
+    background-color: #e6ece3;
+    border-left: 3px solid #55704f;
+}
+
+.aventages h3 {
+    color: #55704f;
+}
+
+.aventages h3 {
+    color: #55704f;
+}
+
+.aventages li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #e2d5d1;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+label {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid #e2d5d1;
+    border-radius: 0;
+    background-color: #ffffff;
+    color: #2e2326;
+    font-family: "Karla", Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 1px solid #6b1a2c;
+    border-color: #6b1a2c;
+}
+
+input[type="checkbox"],
+input[type="radio"]{
+    width: auto;
+    accent-color: #6b1a2c;
+}
+
+.kutia {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 400;
+}
+
+fieldset {
+    margin-top: 0.6rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid #e2d5d1;
+}
+
+legend {
+    padding: 0 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+fieldset.kutia {
+    margin-top: 0.3rem;
+}
+
+form button[type="submit"]{
+    align-self: flex-start;
+    margin-top: 0.3rem;
+}
+
+form button[type="submit"]{
+    align-self: flex-start;
+    margin-top: 1.2rem;
+}
+
+.passsword-wrapper,
+#register-form > div {
+    display: flex;
+}
+
+.passsword-wrapper,
+#register-form > div {
+    display: flex;
+}
+
+.passsword-wrapper input,
+#register-form > div input {
+    flex: 1;
+    min-width: 0;
+}
+
+#show-password,
+#show-confirm-password {
+    padding: 0 1rem;
+    border: 1px solid #e2d5d1;
+    border-left: none;
+    flex-shrink: 0;
+    background-color: #f4e8e6;
+    color: #6b1a2c;
+    font-family: "Karla", Arial, sans-serif;
+    cursor: pointer;
+}
+p#message,
+#contact-message {
+    margin-top: 0.8rem;
+    font-weight: 700;
+}
+
+.sukses {
+    color: #55704f;
+}
+
+.gabim {
+    color: #6b1a2c;
+}
+
+#login-form,
+#register-form {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    background-color: #ffffff;
+    border-top: 3px solid #6b1a2c;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.contact > h2,
+.contact > p{
+    width: 100%;
+    margin: 0;
+}
+
+.contact-info {
+    flex: 1 1 260px;
+    min-width: 0;
+    overflow-wrap: break-word;
+    padding: 2rem;
+    background-color: #f4e8e6;
+}
+
+.contact-info address{
+    font-style: normal;
+}
+
+.contact-info li {
+    padding: 0.4rem 0;
+}
+
+.contact-from {
+    flex: 2 1 360px;
+    min-width: 0;
+    padding: 2rem;
+    background-color: #ffffff;
+    border: 1px solid #e2d5d1;
+}
+
+.porosia-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.detajet-porosise {
+    flex: 3;
+    min-width: 0;
+    margin-bottom: 0;
+    padding:  2rem;
+    background-color: #ffffff;
+    border: 1px solid #e2d5d1;
+}
+
+.permbledhja-porosise{
+    flex: 2;
+    min-width: 0;
+    padding: 2rem;
+    background-color: #f4e8e6; 
+}
+
+#bank-info{
+    margin-top: 1rem;
+    margin-bottom: 0;
+    overflow-wrap: break-word;
+    padding: 1rem 1.25rem;
+    background-color: #e6ece3;
+    border-left: 3px solid #55704f;
+}
+
+#bank-info h3 {
+    color: #55704f;
+}
+
+#bank-info p {
+    margin-bottom: 0.4rem;
+}
+
+#lista-porosise {
+    margin: 1rem 0;
+}
+
+.rreshti-porosise {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #e2d5d1;
+}
+
+.rreshti-porosise span {
+    flex: 1;
+}
+
+.rreshti-porosise button {
+    padding: 0.2rem 0.6rem;
+    border: 1px solid #6b1a2c;
+    cursor: pointer;
+}
+
+#total {
+    font-family: "Libre Caslon Display",Georgia, serif;
+    font-size: 1.4rem;
+    color: #6b1a2c;
+}
+@media (max-width: 900px){
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    header nav ul{
+        justify-content: center;
+    }
+    .produktet-hyrje,
+    .fidelity-wrapper,
+    .contact,
+    .porosia-wrapper{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .produktet-hyrje img{
+        width: 100%;
+        flex: none;
+    }
+    .contact-info,
+    .contact-from{
+        flex: auto;
+    }
+    .produktet{
+        max-width: none;
+    }
+}
+@media (max-width:600px){
+    main{
+        padding:2rem 1rem;
+    }
+    h2,
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    header nav ul{
+        gap: 0.25rem 1rem;
+    }
+    .slide.active{
+        width: 100%;
+    }
+     .slide {
+        min-height: 0;
+        padding-top: 300px;
+        background-position: center top;
+    }
+    .slide article{
+        padding: 1.5rem;
+    }
+    .arrow{
+        top:150px;
+
+    }
+    .next {
+        left: auto;
+        right: 0;
+        margin-left: 0;
+    }
+    #login-form,
+    #register-form,
+    .detajet-porosise,
+    .permbledhja-porosise,
+    .contact-from,
+    .carte,
+    .aventages{
+        padding: 1.5rem;
+    }
+    .produktet-hyrje img {
+        height: 300px;
+    }
+    #show-password,
+    #show-confirm-password{
+        padding: 0 0.5rem;
+        font-size: 0.8rem;
+    }
+    .produktet{
+        flex-basis: 100%;
+    }
+}
+[hidden],
+.produktet[hidden],
+.slide[hidden] {
+    display: none;
+}

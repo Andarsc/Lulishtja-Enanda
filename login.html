@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lulishtja Enanda</title>
+    <title>Lulishtja Enanda - Kyquni </title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="login.js" defer></script>
 </head>
 <body>
     <header>
@@ -17,12 +18,54 @@
                 <li><a href="login.html">Kyçuni</a></li>
                 <li><a href="register.html">Regjistrohuni</a></li>
                 <li><a href="kontakt.html">Na kontaktoni</a></li>
+                <li><a href="porosit.html">Porosit</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+        <section>
+            <h2>Kyquni ne llogarine tuaj </h2>
+            <p>Shkruani email-in dhe fjalekalimin per te vazhduar</p>
 
+            <form id="login-form">
+                <label for="email">Email-i:</label>
+                <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Shkruani email-in"
+                required
+                >
+                <label for="password">Fjalekalimin:</label>
+                <div class="password-wrapper">
+                <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Shkruani fjalekalimin"
+                required
+                >
+                <button type="button" id="show-password">
+                    Shfaq fjalekalimin
+                </div>
+                </button>
+                <label for="remember">
+                    <input type="checkbox" id="remember" name="remember">
+                    Me mbaj mend
+                </label>
+                <button type="submit">Kyquni</button>
+
+                <p id="message"></p>
+            </form>
+            <p>Nuk keni llogari?
+                <a href="register.html">Regjistrohuni</a>
+            </p>
+        </section>
     </main>
+     <footer>
+        <p>Lulishtja Enanda Prishtinë, Kosovë</p>
+        <p>&copy; 2026 Lulishtja Enanda</p>
+    </footer>
 </body>
 </html>
