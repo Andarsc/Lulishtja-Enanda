@@ -1,7 +1,8 @@
 const productPrices = {
     "shto-buqeta": 30,
     "shto-trendafila": 2.5,
-    "shto-bime": 25
+    "shto-bime": 25,
+    "shto-orkide": 35
 };
 
 const cartKey = "enanda-cart";

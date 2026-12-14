@@ -1014,3 +1014,29 @@ p#message, #contact-message {
         transition-duration: 0.01ms !important;
     }
 }
+.citati {
+    margin-top: 3rem;
+    padding: 2rem;
+    border-left: 3px solid var(--leaf);
+    border-radius: 0.6rem;
+    background: #edf1e9;
+}
+.citati blockquote {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #6b1a2c;
+}
+.citati p {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color:#55704f;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+@media (max-width: 600px) {
+    .citati blockquote {
+        font-size: 1.3rem;
+    }
+}
