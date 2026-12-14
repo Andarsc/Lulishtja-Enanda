@@ -640,3 +640,87 @@ textarea {
     font-size: 1.4rem;
     color: #6b1a2c;
 }
+@media (max-width: 900px){
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    header nav ul{
+        justify-content: center;
+    }
+    .produktet-hyrje,
+    .fidelity-wrapper,
+    .contact,
+    .porosia-wrapper{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .produktet-hyrje img{
+        width: 100%;
+        flex: none;
+    }
+    .contact-info,
+    .contact-from{
+        flex: auto;
+    }
+    .produktet{
+        max-width: none;
+    }
+}
+@media (max-width:600px){
+    main{
+        padding:2rem 1rem;
+    }
+    h2,
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    header nav ul{
+        gap: 0.25rem 1rem;
+    }
+    .slide.active{
+        width: 100%;
+    }
+     .slide {
+        min-height: 0;
+        padding-top: 300px;
+        background-position: center top;
+    }
+    .slide article{
+        padding: 1.5rem;
+    }
+    .arrow{
+        top:150px;
+
+    }
+    .next {
+        left: auto;
+        right: 0;
+        margin-left: 0;
+    }
+    #login-form,
+    #register-form,
+    .detajet-porosise,
+    .permbledhja-porosise,
+    .contact-from,
+    .carte,
+    .aventages{
+        padding: 1.5rem;
+    }
+    .produktet-hyrje img {
+        height: 300px;
+    }
+    #show-password,
+    #show-confirm-password{
+        padding: 0 0.5rem;
+        font-size: 0.8rem;
+    }
+    .produktet{
+        flex-basis: 100%;
+    }
+}
+[hidden],
+.produktet[hidden],
+.slide[hidden] {
+    display: none;
+}
