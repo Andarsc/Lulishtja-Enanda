@@ -113,18 +113,17 @@ header nav a{
     font-size:0.95rem;
     font-weight:400;
     text-transform: uppercase;
-    border-bottom-color: 2px solid transparent;
     color:#2e2326;
     font-size:0.95rem;
+    text-decoration: none;
 }
 header nav a:hover {
     color: #6b1a2c;
-    border-bottom-color: #55704f;
+    font-weight: 700;
 }
 header nav a[aria-current="page"] {
     color: #6b1a2c;
     font-weight: 700;
-    border-bottom-color: #6b1a2c;
 }
 #numri-porosise {
     font-weight: 700;
