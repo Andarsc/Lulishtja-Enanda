@@ -403,3 +403,168 @@ footer {
     padding: 0.6rem 0;
     border-bottom: 1px solid #e2d5d1;
 }
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+label {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid #e2d5d1;
+    border-radius: 0;
+    background-color: #ffffff;
+    color: #2e2326;
+    font-family: "Karla", Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 1px solid #6b1a2c;
+    border-color: #6b1a2c;
+}
+
+input[type="checkbox"],
+input[type="radio"]{
+    width: auto;
+    accent-color: #6b1a2c;
+}
+
+.kutia {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 400;
+}
+
+fieldset {
+    margin-top: 0.6rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid #e2d5d1;
+}
+
+legend {
+    padding: 0 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+fieldset.kutia {
+    margin-top: 0.3rem;
+}
+
+form button[type="submit"]{
+    align-self: flex-start;
+    margin-top: 0.3rem;
+}
+
+form button[type="submit"]{
+    align-self: flex-start;
+    margin-top: 1.2rem;
+}
+
+.passsword-wrapper,
+#register-form > div {
+    display: flex;
+}
+
+.passsword-wrapper,
+#register-form > div {
+    display: flex;
+}
+
+.passsword-wrapper input,
+#register-form > div input {
+    flex: 1;
+    min-width: 0;
+}
+
+#show-password,
+#show-confirm-password {
+    padding: 0 1rem;
+    border: 1px solid #e2d5d1;
+    border-left: none;
+    flex-shrink: 0;
+    background-color: #f4e8e6;
+    color: #6b1a2c;
+    font-family: "Karla", Arial, sans-serif;
+    cursor: pointer;
+}
+p#message,
+#contact-message {
+    margin-top: 0.8rem;
+    font-weight: 700;
+}
+
+.sukses {
+    color: #55704f;
+}
+
+.gabim {
+    color: #6b1a2c;
+}
+
+#login-form,
+#register-form {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    background-color: #ffffff;
+    border-top: 3px solid #6b1a2c;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.contact > h2,
+.contact > p{
+    width: 100%;
+    margin: 0;
+}
+
+.contact-info {
+    flex: 1 1 260px;
+    min-width: 0;
+    overflow-wrap: break-word;
+    padding: 2rem;
+    background-color: #f4e8e6;
+}
+
+.contact-info address{
+    font-style: normal;
+}
+
+.contact-info li {
+    padding: 0.4rem 0;
+}
+
+.contact-from {
+    flex: 2 1 360px;
+    min-width: 0;
+    padding: 2rem;
+    background-color: #ffffff;
+    border: 1px solid #e2d5d1;
+}
+
