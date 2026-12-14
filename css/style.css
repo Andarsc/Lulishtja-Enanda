@@ -573,3 +573,70 @@ textarea {
     border: 1px solid #e2d5d1;
 }
 
+.porosia-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.detajet-porosise {
+    flex: 3;
+    min-width: 0;
+    margin-bottom: 0;
+    padding:  2rem;
+    background-color: #ffffff;
+    border: 1px solid #e2d5d1;
+}
+
+.permbledhja-porosise{
+    flex: 2;
+    min-width: 0;
+    padding: 2rem;
+    background-color: #f4e8e6; 
+}
+
+#bank-info{
+    margin-top: 1rem;
+    margin-bottom: 0;
+    overflow-wrap: break-word;
+    padding: 1rem 1.25rem;
+    background-color: #e6ece3;
+    border-left: 3px solid #55704f;
+}
+
+#bank-info h3 {
+    color: #55704f;
+}
+
+#bank-info p {
+    margin-bottom: 0.4rem;
+}
+
+#lista-porosise {
+    margin: 1rem 0;
+}
+
+.rreshti-porosise {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #e2d5d1;
+}
+
+.rreshti-porosise span {
+    flex: 1;
+}
+
+.rreshti-porosise button {
+    padding: 0.2rem 0.6rem;
+    border: 1px solid #6b1a2c;
+    cursor: pointer;
+}
+
+#total {
+    font-family: "Libre Caslon Display",Georgia, serif;
+    font-size: 1.4rem;
+    color: #6b1a2c;
+}
